@@ -2,6 +2,7 @@
 .vscode/
 .cache/
 cmake-build-*/
+compile_commands.json
 out/
 libs/lib/Frameworks/GStreamer.framework
 *_qmlcache.qrc

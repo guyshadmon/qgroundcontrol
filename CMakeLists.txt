@@ -105,6 +105,9 @@ endif()
 #               Qt6 Configuration
 #######################################################
 
+# Set QML language server configuration BEFORE finding Qt6
+set(QT_QML_GENERATE_QMLLS_INI ON)
+
 find_package(Qt6
     ${QGC_QT_MINIMUM_VERSION}...${QGC_QT_MAXIMUM_VERSION}
     REQUIRED

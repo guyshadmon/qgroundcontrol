@@ -1,11 +1,11 @@
 /****************************************************************************
- *
- * (c) 2009-2024 QGROUNDCONTROL PROJECT <http://www.qgroundcontrol.org>
- *
- * QGroundControl is licensed according to the terms in the file
- * COPYING.md in the root of the source code directory.
- *
- ****************************************************************************/
+*
+* (c) 2009-2024 QGROUNDCONTROL PROJECT <http://www.qgroundcontrol.org>
+*
+* QGroundControl is licensed according to the terms in the file
+* COPYING.md in the root of the source code directory.
+*
+****************************************************************************/
 
 #pragma once
 
@@ -16,9 +16,7 @@ class CustomFirmwarePlugin;
 class FirmwarePlugin;
 
 /// This custom implementation of FirmwarePluginFactory creates a custom build which only supports
-/// PX4 Pro firmware running on a multi-rotor vehicle. This is turn removes portions of the QGC UI
-/// related to other firmware and vehicle types. This creating a more simplified UI for a specific
-/// type of vehicle.
+/// APM firmware running on a multi-rotor vehicle.
 class CustomFirmwarePluginFactory : public FirmwarePluginFactory
 {
     Q_OBJECT

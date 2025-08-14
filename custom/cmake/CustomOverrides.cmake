@@ -16,10 +16,12 @@ if(EXISTS ${CMAKE_SOURCE_DIR}/custom/deploy/windows/WindowsQGC.ico)
     set(QGC_WINDOWS_ICON_PATH "${CMAKE_SOURCE_DIR}/custom/deploy/windows/WindowsQGC.ico" CACHE FILEPATH "Windows Icon Path" FORCE)
 endif()
 
-# Build a single flight stack by disabling APM support
-set(QGC_DISABLE_APM_MAVLINK ON CACHE BOOL "Disable APM Dialect" FORCE)
-set(QGC_DISABLE_APM_PLUGIN ON CACHE BOOL "Disable APM Plugin" FORCE)
+# Build a single flight stack by disabling PX4 support
+set(QGC_DISABLE_PX4_MAVLINK ON CACHE BOOL "Disable PX4 Dialect" FORCE)
+set(QGC_DISABLE_PX4_PLUGIN ON CACHE BOOL "Disable PX4 Plugin" FORCE)
+set(QGC_DISABLE_PX4_PLUGIN_FACTORY ON CACHE BOOL "Disable PX4 Plugin Factory" FORCE)
+
+# We implement our own APM plugin factory
 set(QGC_DISABLE_APM_PLUGIN_FACTORY ON CACHE BOOL "Disable APM Plugin Factory" FORCE)
 
-# We implement our own PX4 plugin factory
-set(QGC_DISABLE_PX4_PLUGIN_FACTORY ON CACHE BOOL "Disable PX4 Plugin Factory" FORCE)
+set(QGC_APPIMAGE_APPRUN_PATH "${CMAKE_SOURCE_DIR}/custom/deploy/linux/AppRun" CACHE FILEPATH "AppImage AppRun Path" FORCE)

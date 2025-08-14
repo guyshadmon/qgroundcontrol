@@ -77,8 +77,8 @@ public:
 
     void cleanup() final;
     QGCOptions *options() final { return _options; }
-    QString brandImageIndoor() const final { return QStringLiteral("/custom/img/dronecode-white.svg"); }
-    QString brandImageOutdoor() const final { return QStringLiteral("/custom/img/dronecode-black.svg"); }
+    QString brandImageIndoor() const final { return QStringLiteral("/res/drone.png"); }
+    QString brandImageOutdoor() const final { return QStringLiteral("/res/drone.png"); }
     bool overrideSettingsGroupVisibility(const QString &name) final;
     /// This allows you to override/hide QGC Application settings
     bool adjustSettingMetaData(const QString &settingsGroup, FactMetaData &metaData) final;

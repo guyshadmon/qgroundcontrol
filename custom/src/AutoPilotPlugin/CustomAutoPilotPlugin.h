@@ -1,25 +1,25 @@
 /****************************************************************************
- *
- * (c) 2009-2024 QGROUNDCONTROL PROJECT <http://www.qgroundcontrol.org>
- *
- * QGroundControl is licensed according to the terms in the file
- * COPYING.md in the root of the source code directory.
- *
- ****************************************************************************/
+*
+* (c) 2009-2024 QGROUNDCONTROL PROJECT <http://www.qgroundcontrol.org>
+*
+* QGroundControl is licensed according to the terms in the file
+* COPYING.md in the root of the source code directory.
+*
+****************************************************************************/
 #pragma once
 
-#include "PX4AutoPilotPlugin.h"
+#include "APMAutoPilotPlugin.h"
 
 class Vehicle;
 
-class CustomAutoPilotPlugin : public PX4AutoPilotPlugin
+class CustomAutoPilotPlugin : public APMAutoPilotPlugin
 {
     Q_OBJECT
 
 public:
     explicit CustomAutoPilotPlugin(Vehicle *vehicle, QObject *parent = nullptr);
 
-    /// This allows us to hide most Vehicle Setup pages unless we are in Advanced Mmode
+    // This allows us to hide most Vehicle Setup pages unless we are in Advanced Mmode
     const QVariantList &vehicleComponents() final;
 
 private slots:

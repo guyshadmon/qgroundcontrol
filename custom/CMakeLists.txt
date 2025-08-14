@@ -50,6 +50,7 @@ set(CUSTOM_SOURCES
 
 set(CUSTOM_LIBRARIES
     CustomModule
+    AutoPilotPluginsAPMModule
     CACHE INTERNAL "" FORCE
 )
 
